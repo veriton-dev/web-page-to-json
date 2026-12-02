@@ -1,0 +1,10 @@
+{
+  "name": "veriton-web-page-to-json",
+  "version": "1.0.0",
+  "description": "Pay $0.003 USDC on Base and get JSON-LD, OpenGraph, headings, links and forms from any public page. x402 v2, no account, no API key.",
+  "type": "module",
+  "bin": { "web-page-to-json": "./bin.mjs" },
+  "scripts": { "test": "node test.mjs" },
+  "dependencies": { "viem": "^2.58.8" },
+  "license": "MIT"
+}
