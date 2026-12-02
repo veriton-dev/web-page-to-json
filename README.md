@@ -10,9 +10,11 @@ npm install
 PAYER_PRIVATE_KEY=0x… node bin.mjs https://example.com
 ```
 
-[![Listed on PayAPI Market](https://payapi.market/badge/web-page-to-json.svg)](https://payapi.market/api/web-page-to-json)
+Also listed on [PayAPI Market](https://payapi.market/api/web-page-to-json).
 
-Also on [PayAPI Market](https://payapi.market/api/web-page-to-json). Free to list, PayAPI takes 0% of each job.
+*Deliberately no badge here.* PayAPI's badge is labelled **"Settlement-verified"**, and that listing has not had
+a paid call land yet. Showing it would claim a settlement record that does not exist — the same kind of false
+traction signal as buying stars. When a real call settles, the badge will mean something.
 
 ## Try it before you pay
 
